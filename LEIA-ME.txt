@@ -1,0 +1,21 @@
+RS RUNNER - COMO INSTALAR COMO APLICATIVO
+
+Esta pasta e um aplicativo web instalavel (PWA). Depois de instalado, funciona sem internet.
+
+PASSO A PASSO (gratis, uns 3 minutos)
+1. No computador, extraia este ZIP.
+2. Abra https://app.netlify.com/drop no navegador (crie uma conta gratis, se pedir).
+3. Arraste a PASTA extraida para a area indicada. Em segundos voce recebe um endereco, por exemplo https://nome-aleatorio.netlify.app
+4. No celular (Android), abra esse endereco no Chrome e espere o jogo carregar uma vez.
+5. Toque nos tres pontinhos do Chrome e escolha "Instalar aplicativo" (ou "Adicionar a tela inicial").
+6. Pronto: o icone do esquilo aparece na tela inicial. Abre em tela cheia e funciona offline.
+
+No iPhone: abra o endereco no Safari, toque em Compartilhar e depois em "Adicionar a Tela de Inicio".
+
+QUER UM APK DE VERDADE (Android)?
+Com o endereco do passo 3, entre em https://www.pwabuilder.com, cole o endereco e escolha "Package for stores" > Android. Ele gera o APK.
+
+SEM HOSPEDAR NADA
+O arquivo index.html tambem funciona sozinho: abra-o direto no navegador do celular ou do computador. Nesse modo nao ha instalacao com icone.
+
+Seu progresso (fase) e a qualidade grafica ficam salvos no proprio aparelho.
